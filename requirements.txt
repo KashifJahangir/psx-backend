@@ -1,0 +1,4 @@
+flask==3.0.3
+flask-cors==4.0.1
+psxdata==0.1.0a5
+gunicorn==23.0.0
